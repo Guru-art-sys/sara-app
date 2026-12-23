@@ -1,5 +1,5 @@
 // アプリを更新したら、この番号を変える（sara/build.mjs は自動で変える）
-const CACHE = 'sara-app-vfea204ff46be';
+const CACHE = 'sara-app-vc9912e537c41';
 const FILES = ['./', 'icon-180.png', 'icon-192.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting()));
